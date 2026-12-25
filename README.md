@@ -1,6 +1,6 @@
 # Muhammad Nawaz | Developer portfolio
 
-Developed by [Hunain Zahid](https://hunainafridi.github.io/portfolio/).
+Developed by [Muhammad Nawaz](https://github.com/mnawaz6465-web/MNawaz-portfolio.git).
 
 ## Run locally
 
