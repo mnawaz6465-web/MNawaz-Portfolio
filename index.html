@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muhammad Nawaz | Web & Mobile Developer</title>
+    <meta
+      name="description"
+      content="Muhammad Nawaz, Computer Science graduate from UET Mardan. Explore my web and mobile projects, experience, and CV."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/mn.svg" />
+    <script>
+      try {
+        if (localStorage.getItem("nawaz-theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+          document.querySelector("meta[name=theme-color]").content = "#091915";
+        }
+      } catch {}
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches)
+        document.documentElement.classList.add("still");
+    </script>
+  </head>
+  <body style="margin: 0">
+    <div id="root"></div>
+    <script type="module" src="/main.jsx"></script>
+  </body>
+</html>
